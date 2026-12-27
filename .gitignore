@@ -1,0 +1,26 @@
+# Simulation output
+sim/*
+!sim/.gitkeep
+*.vvp
+*.vcd
+*.fst
+
+# Gowin build output
+impl/
+*.gprj.user
+*.fs
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Downloaded training data and saved checkpoints
+model/data/
+*.npz
+*.pt
+
+# Local tools
+.vscode/
+.claude/
